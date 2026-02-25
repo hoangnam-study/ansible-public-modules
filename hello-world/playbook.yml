@@ -1,0 +1,7 @@
+- name: Hello world playbook!
+  hosts: all
+
+  tasks:
+    - name: hello message
+      debug:
+        msg: "hello world!"
